@@ -1,0 +1,61 @@
+{
+  "best_model": "LightGBM Regressor",
+  "target": "sales",
+  "features": [
+    "day",
+    "day_of_week",
+    "month",
+    "week_of_year",
+    "lag_1",
+    "lag_7",
+    "lag_14",
+    "rolling_mean_7",
+    "rolling_mean_14"
+  ],
+  "metrics": [
+    {
+      "Model": "LightGBM Regressor",
+      "MAE": 2.8460625469,
+      "RMSE": 4.0877706298,
+      "R2": 0.5743522745,
+      "WAPE (%)": 40.0429083738,
+      "Bias": -0.1374593465
+    },
+    {
+      "Model": "Random Forest Regressor",
+      "MAE": 2.9681651261,
+      "RMSE": 4.1442966314,
+      "R2": 0.5624991061,
+      "WAPE (%)": 41.7608405375,
+      "Bias": -0.1223716185
+    },
+    {
+      "Model": "XGBoost Regressor",
+      "MAE": 2.9430341832,
+      "RMSE": 4.164429056,
+      "R2": 0.5582381429,
+      "WAPE (%)": 41.4072586928,
+      "Bias": 0.0212909589
+    },
+    {
+      "Model": "Baseline rata-rata 7 hari",
+      "MAE": 2.8848214286,
+      "RMSE": 4.2136201902,
+      "R2": 0.5477401319,
+      "WAPE (%)": 40.5882296099,
+      "Bias": -0.0346382784
+    },
+    {
+      "Model": "Baseline lag_7",
+      "MAE": 3.7649038462,
+      "RMSE": 5.6032413925,
+      "R2": 0.2002468775,
+      "WAPE (%)": 52.9706207301,
+      "Bias": -0.1991987179
+    }
+  ],
+  "data_period": [
+    "2023-01-01",
+    "2023-06-30"
+  ]
+}

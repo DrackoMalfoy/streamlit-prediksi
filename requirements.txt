@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+joblib
+# Versi di bawah sama dengan versi di Colab saat model diekspor (dicek 26 Nov 2026),
+# supaya best_model.pkl bisa dimuat tanpa peringatan.
+# Butuh Python 3.12 atau 3.13 (scikit-learn 1.6.1 belum punya paket siap pakai untuk Python 3.14).
+scikit-learn==1.6.1
+xgboost==3.4.1
+lightgbm==4.6.0
