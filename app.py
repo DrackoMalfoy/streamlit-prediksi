@@ -35,11 +35,11 @@ DEFAULT_FEATURES = [
 MIN_HISTORY = 14  # fitur lag_14 dan rolling_mean_14 butuh minimal 14 hari riwayat
 
 # Palet tema aurora
-INK = "#1e1b3a"
-MUTED = "#5b5780"
-VIOLET = "#6246ea"
-CORAL = "#e8486b"
-GRID = "rgba(30,27,58,0.09)"
+INK = "#2f3844"
+MUTED = "#65707d"
+VIOLET = "#5d7690"
+CORAL = "#b87565"
+GRID = "rgba(47,56,68,0.09)"
 
 st.set_page_config(page_title="Prediksi Permintaan Coffee Shop", page_icon="☕", layout="wide")
 
@@ -54,11 +54,11 @@ GLASS_CSS = """
 
 .stApp {
     background:
-        radial-gradient(ellipse at 8% 4%,   #cdbcff 0%, transparent 46%),
-        radial-gradient(ellipse at 96% 10%, #ffc9b0 0%, transparent 44%),
-        radial-gradient(ellipse at 82% 96%, #a8ecd8 0%, transparent 48%),
-        radial-gradient(ellipse at 4% 92%,  #ffc2dc 0%, transparent 42%),
-        #f3f1ff;
+        radial-gradient(ellipse at 8% 4%,   #d5dae6 0%, transparent 46%),
+        radial-gradient(ellipse at 96% 10%, #ecdfd6 0%, transparent 44%),
+        radial-gradient(ellipse at 82% 96%, #d2e2da 0%, transparent 48%),
+        radial-gradient(ellipse at 4% 92%,  #e7dce0 0%, transparent 42%),
+        #f1f2f3;
     background-attachment: fixed;
 }
 .stApp, .stApp p, .stApp label, .stApp input, .stApp button, .stApp li {
@@ -66,7 +66,7 @@ GLASS_CSS = """
 }
 .stApp h1, .stApp h2, .stApp h3, .kpi b {
     font-family: 'Bricolage Grotesque', 'Figtree', system-ui, sans-serif;
-    color: #1e1b3a;
+    color: #2f3844;
     letter-spacing: -0.015em;
 }
 header[data-testid="stHeader"] { background: transparent; }
@@ -74,7 +74,7 @@ header[data-testid="stHeader"] { background: transparent; }
 
 /* Judul langsung di atas latar, tanpa kotak */
 .title h1 { font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 800; line-height: 1.05; margin: 0; padding: 0; }
-.title p { color: #5b5780; margin: 0.7rem 0 1.2rem; max-width: 62ch; line-height: 1.6; }
+.title p { color: #65707d; margin: 0.7rem 0 1.2rem; max-width: 62ch; line-height: 1.6; }
 
 /* Satu rumus kaca */
 .st-key-controls, .kpi, .st-key-chart, .st-key-top, .st-key-trend,
@@ -84,7 +84,7 @@ header[data-testid="stHeader"] { background: transparent; }
     -webkit-backdrop-filter: blur(22px) saturate(170%);
     border: 1px solid rgba(255, 255, 255, 0.9);
     border-radius: 24px;
-    box-shadow: 0 14px 40px rgba(75, 56, 150, 0.12);
+    box-shadow: 0 14px 40px rgba(55, 68, 85, 0.12);
 }
 .st-key-controls, .st-key-chart, .st-key-top, .st-key-trend { padding: 1.2rem 1.4rem; }
 
@@ -92,15 +92,15 @@ header[data-testid="stHeader"] { background: transparent; }
 [data-baseweb="select"] > div, [data-testid="stSelectbox"] [role="group"] {
     background: rgba(255, 255, 255, 0.8);
     border-radius: 14px;
-    border-color: rgba(98, 70, 234, 0.2);
+    border-color: rgba(93, 118, 144, 0.2);
 }
 
 /* KPI: total sebagai elemen utama */
 .kpis { display: grid; grid-template-columns: 1.7fr 1fr 1fr; gap: 1rem; margin: 0.4rem 0 1rem; }
 .kpi { padding: 1.3rem 1.5rem; display: flex; flex-direction: column; justify-content: space-between; gap: 0.6rem; }
-.kpi span { color: #5b5780; font-weight: 500; }
+.kpi span { color: #65707d; font-weight: 500; }
 .kpi b { font-size: 2.3rem; font-weight: 800; line-height: 1; }
-.kpi.main { background: linear-gradient(125deg, #5a3ee0 0%, #8b4fe0 52%, #d9437a 100%); border-color: rgba(255,255,255,0.5); }
+.kpi.main { background: linear-gradient(125deg, #4f657e 0%, #64778b 52%, #77908a 100%); border-color: rgba(255,255,255,0.5); }
 .kpi.main span, .kpi.main b { color: #fff; }
 .kpi.main b { font-size: clamp(3rem, 7vw, 4.6rem); }
 
@@ -111,8 +111,8 @@ header[data-testid="stHeader"] { background: transparent; }
     border: 1px solid #fff; border-radius: 999px;
 }
 .stTabs [role="tab"] { height: 2.4rem; padding: 0 1.2rem; border-radius: 999px; }
-.stTabs [role="tab"] p { color: #5b5780; font-weight: 600; }
-.stTabs [role="tab"][aria-selected="true"] { background: #1e1b3a; }
+.stTabs [role="tab"] p { color: #65707d; font-weight: 600; }
+.stTabs [role="tab"][aria-selected="true"] { background: #2f3844; }
 .stTabs [role="tab"][aria-selected="true"] p { color: #fff; }
 .stTabs [data-baseweb="tab-highlight"], .stTabs [data-baseweb="tab-border"],
 .stTabs .react-aria-SelectionIndicator { display: none; }
@@ -120,11 +120,11 @@ header[data-testid="stHeader"] { background: transparent; }
 
 [data-testid="stDataFrame"] { border-radius: 16px; overflow: hidden; }
 .stDownloadButton button {
-    background: #1e1b3a; color: #fff; border: none; border-radius: 999px; padding: 0.6rem 1.4rem;
+    background: #2f3844; color: #fff; border: none; border-radius: 999px; padding: 0.6rem 1.4rem;
 }
 .stDownloadButton button p { color: #fff; }
-.stDownloadButton button:hover { background: #6246ea; color: #fff; }
-.stDownloadButton button:focus-visible { outline: 3px solid #6246ea; outline-offset: 2px; }
+.stDownloadButton button:hover { background: #5d7690; color: #fff; }
+.stDownloadButton button:focus-visible { outline: 3px solid #5d7690; outline-offset: 2px; }
 
 .stApp h3 { font-size: 1.3rem; }
 
@@ -184,8 +184,8 @@ def area_chart(series):
     data = series.rename("Unit").reset_index().rename(columns={DATE_COL: "Tanggal"})
     gradient = alt.Gradient(
         gradient="linear",
-        stops=[alt.GradientStop(color="rgba(98,70,234,0.0)", offset=0),
-               alt.GradientStop(color="rgba(98,70,234,0.38)", offset=1)],
+        stops=[alt.GradientStop(color="rgba(93,118,144,0.0)", offset=0),
+               alt.GradientStop(color="rgba(93,118,144,0.38)", offset=1)],
         x1=1, x2=1, y1=1, y2=0,
     )
     chart = alt.Chart(data).mark_area(
